@@ -1,1 +1,1 @@
-Welcome to the confluence wiki!
+Welcome to the BO confluence wiki!
