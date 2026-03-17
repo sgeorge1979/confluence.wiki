@@ -1,1 +1,1 @@
-Welcome to the Back Office confluence wiki!
+Welcome to the Back Office Confluence wiki!
