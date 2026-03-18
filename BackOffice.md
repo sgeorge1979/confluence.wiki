@@ -1,3 +1,4 @@
-Welcome to the Back Office(BO) Application Confluence wiki Page JBOSS New!
+Welcome to the Back Office(BO) Application Confluence wiki Page JBOSS!
 # Testing
 New Changes
+Other Changes
